@@ -309,6 +309,22 @@ html:lang(en) .tagline { font-family: var(--sans); }
 .shots img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; opacity: .78; transition: opacity var(--d1), transform var(--d2) var(--ease-out); }
 .shots button:hover img, .shots button:focus-visible img { opacity: 1; transform: scale(1.03); }
 
+/* Serial notes: OFF THE RECORD's player-feedback corner under the screenshots. */
+.serial { margin-top: var(--s6); padding-top: var(--s5); border-top: 1px solid var(--line); display: grid; gap: var(--s3); }
+.serial-title { margin: 0; font: 500 var(--t-lead)/1.4 var(--serif); color: var(--g-accent); text-wrap: balance; }
+html:lang(en) .serial-title { font-family: var(--sans); }
+.serial-body { display: grid; gap: var(--s2); max-width: 40em; color: color-mix(in srgb, var(--text) 84%, var(--g-bg)); }
+.serial-comments { margin-top: var(--s2); display: grid; gap: var(--s2); justify-items: start; }
+.serial-open {
+  font: 500 var(--t-small)/1 var(--sans); padding: var(--s2) var(--s3); cursor: pointer;
+  background: transparent; border: 1px solid var(--g-accent); color: color-mix(in srgb, var(--g-accent) 78%, #fff);
+  transition: background var(--d1);
+}
+.serial-open:hover, .serial-open:focus-visible { background: color-mix(in srgb, var(--g-accent) 16%, transparent); }
+.serial-fallback { font-size: var(--t-small); color: var(--muted); }
+.serial-comments.is-loaded { justify-items: stretch; }
+.serial-comments.is-loaded .serial-fallback { display: none; }
+
 /* Next feature slate at the end of a game: centred, like the card that opened it. */
 .next {
   display: grid; justify-items: center; gap: var(--s2); text-align: center; text-decoration: none;

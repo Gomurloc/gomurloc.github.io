@@ -3,6 +3,7 @@ import { initStickyHeader } from './header.js';
 import { initLightbox } from './lightbox.js';
 import { initStage } from './stage.js';
 import { runIntro } from './intro-run.js';
+import { initComments } from './comments.js';
 
 const doc = document;
 
@@ -18,6 +19,7 @@ runIntro(doc);
 initMenu(doc.querySelector('.title-menu'));
 initStickyHeader(doc.querySelector('[data-header]'), doc.getElementById('top'));
 initLightbox(doc, doc.getElementById('lightbox'));
+initComments(doc);
 
 // Language links carry the current section over to the other page.
 doc.addEventListener('click', (e) => {
