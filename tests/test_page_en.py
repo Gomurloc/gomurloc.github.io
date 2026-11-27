@@ -18,7 +18,7 @@ class PageEn(unittest.TestCase):
         for s in ["Skip", "Sound on", "Replay intro", "SELECT A GAME", "Game titles and art © their respective creators",
                   "For publishing, collaboration, or job and contract offers, email us.",
                   "Top Excellence Award (최우수상), 2026 Future Game Jam",
-                  "Ko Yujun (design, sound) · 이유진 (development) · 권유담 (art)"]:
+                  "Ko Yujun (design, development, sound) · 권유담 (art) · 이유진 (early development)"]:
             self.assertIn(s, self.p.text)
         self.assertNotIn("Grand prize", self.p.text)
         self.assertNotIn("3U", self.p.raw)

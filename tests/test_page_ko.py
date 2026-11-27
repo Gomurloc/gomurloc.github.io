@@ -24,7 +24,7 @@ class PageKo(unittest.TestCase):
 
     def test_credits_exact(self):
         credits = [e.text.strip() for e in self.p.select("p", class_="credit")]
-        self.assertEqual(credits, ["고유준 · 이유진 · 권유담", "고유준 기획·사운드 · 이유진 개발 · 권유담 아트"])
+        self.assertEqual(credits, ["고유준 · 이유진 · 권유담", "고유준 기획·개발·사운드 · 권유담 아트 · 이유진 초기 개발"])
 
     def test_no_team_name(self):
         self.assertNotIn("삼유", self.p.raw)
